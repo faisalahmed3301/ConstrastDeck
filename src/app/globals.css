@@ -80,7 +80,7 @@ body {
 
 .nav-brand {
   font-weight: 700;
-  font-size: 1.02rem;
+  font-size: 1.18rem;
   color: var(--hero-ink);
   text-decoration: none;
   letter-spacing: 0.02em;
@@ -88,7 +88,7 @@ body {
 }
 
 .nav-doc-badge {
-  font-size: 0.78rem;
+  font-size: 0.88rem;
   color: var(--text-muted);
   background-color: var(--bg-subtle);
   border: 1px solid var(--border);
@@ -116,10 +116,10 @@ body {
   -webkit-backdrop-filter: blur(12px);
   color: var(--hero-ink);
   border: 1px solid var(--nav-glass-border);
-  padding: 0.38rem 0.75rem;
+  padding: 0.44rem 0.9rem;
   border-radius: 999px;
   cursor: pointer;
-  font-size: 0.84rem;
+  font-size: 0.94rem;
   font-family: inherit;
   line-height: 1.2;
   white-space: nowrap;
@@ -140,11 +140,11 @@ body {
 
 .nav-center-box {
   position: absolute;
-  top: -19px;
+  top: -21px;
   display: flex;
   flex-direction: column;
   align-items: stretch;
-  min-width: 340px;
+  min-width: 390px;
   border-radius: 6px;
   background-color: var(--nav-glass-bg);
   backdrop-filter: blur(18px);
@@ -168,8 +168,8 @@ body {
   border: none;
   color: var(--hero-ink-muted);
   font-family: inherit;
-  font-size: 0.82rem;
-  padding: 0.26rem 0.7rem;
+  font-size: 0.95rem;
+  padding: 0.34rem 0.85rem;
   border-radius: 4px;
   cursor: pointer;
   transition: color 0.15s ease, background-color 0.15s ease;
@@ -220,8 +220,8 @@ body {
   border: none;
   color: var(--hero-ink-muted);
   font-family: inherit;
-  font-size: 0.82rem;
-  padding: 0.42rem 0.65rem;
+  font-size: 0.92rem;
+  padding: 0.48rem 0.75rem;
   border-radius: 4px;
   cursor: pointer;
   text-align: left;
@@ -248,10 +248,10 @@ body {
   background-color: var(--hero-cta-bg);
   color: var(--hero-cta-fg);
   border: 1px solid var(--hero-cta-bg);
-  padding: 0.42rem 1rem;
+  padding: 0.46rem 1.12rem;
   border-radius: 999px;
   cursor: pointer;
-  font-size: 0.84rem;
+  font-size: 0.94rem;
   font-weight: 600;
   font-family: inherit;
   line-height: 1.2;
@@ -1214,14 +1214,17 @@ article.doc-card {
 
 .footer-brand {
   font-weight: 700;
-  font-size: 0.88rem;
+  font-size: 0.92rem;
   letter-spacing: 0.06em;
+  padding-left: 0.06em;
   color: var(--text-main);
+  text-align: center;
 }
 
 .footer-links {
   display: flex;
   align-items: center;
+  justify-content: center;
   gap: 1rem;
 }
 
@@ -1239,13 +1242,17 @@ article.doc-card {
 }
 
 .footer-watermark {
-  max-width: 1080px;
-  margin: 0 auto;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
   text-align: center;
-  font-size: clamp(2.8rem, 11vw, 8.5rem);
+  font-size: clamp(2rem, 8.2vw, 6.8rem);
   font-weight: 700;
   letter-spacing: 0.04em;
+  padding-left: 0.04em;
   line-height: 0.88;
+  white-space: nowrap;
   color: transparent;
   -webkit-text-stroke: 1px color-mix(in srgb, var(--border) 85%, transparent);
   user-select: none;
