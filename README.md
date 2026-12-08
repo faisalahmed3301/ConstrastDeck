@@ -8,6 +8,9 @@ Instead of forcing everyone into the same bright, dark, or sepia theme, Contrast
 
 ---
 
+https://github.com/user-attachments/assets/697eefc8-3ebc-4964-af55-fe93e382b43c
+
+---
 ## Table of Contents
 
 - [The Problem](#the-problem)
